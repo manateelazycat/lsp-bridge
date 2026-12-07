@@ -3,7 +3,7 @@
   "languageId": "cmake",
   "command": [
     "neocmakelsp",
-    "--stdio"
+    "stdio"
   ],
   "settings": {}
 }
