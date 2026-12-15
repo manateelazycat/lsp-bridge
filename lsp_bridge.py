@@ -4,7 +4,6 @@
 # /// script
 # dependencies = [
 #   "epc",
-#   "orjson",
 #   "packaging",
 #   "sexpdata",
 #   "six",
